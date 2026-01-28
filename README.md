@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently learning **Full Stack Development**
 
-- 💬 Ask me about **Help with classwork or basketbal;l**
+- 💬 Ask me about **Help with classwork or basketball**
 
 - 📫 How to reach me **emaricheau@brooklynsteamcenter.org**
 
