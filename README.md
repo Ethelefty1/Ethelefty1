@@ -1,16 +1,16 @@
-## Hi there 👋
+<h1 align="center">Yo👋, I'm Elijah</h1>
+<h3 align="center">A Basketball player that takes his grades very seriously</h3>
 
-<!--
-**Ethelefty1/Ethelefty1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🌱 I’m currently learning **Full Stack Development**
 
-Here are some ideas to get you started:
+- 💬 Ask me about **Help with classwork or basketbal;l**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📫 How to reach me **emaricheau@brooklynsteamcenter.org**
+
+- ⚡ Fun fact **I am a starter on my varsity team.**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+</p>
+
+
